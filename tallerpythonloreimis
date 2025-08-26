@@ -1,0 +1,14 @@
+nm = input("coloque su nombre: ")
+apll = input("coloque su apellido: ")
+edad = int(input("coloque su edad: "))
+sx = input("coloque su sexo (Masculino/Femenino): ")
+
+if edad >= 18:
+    print("Es mayor de edad.")
+else:
+    print("Es menor de edad.")
+
+if sx == "masculino":
+    print("Es un Hombre.")
+else:
+    print("Es una Mujer.")
